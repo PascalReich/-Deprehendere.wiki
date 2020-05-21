@@ -13,7 +13,7 @@
 
 1. `cd ./-Deprehendere`
 2. `pip install -r`
-3. `python main.py`
+3. `python3 main.py` NOTE: 'python3' could just be `python` or it could be version-specific 'python38' it really depends on how you installed it.
 
 ***
 
