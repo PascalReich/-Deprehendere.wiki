@@ -1,8 +1,28 @@
 # Welcome to the -Deprehendere wiki!
 
-## Command for SE
+## Command to Host local Project Deprehendere server on port 5000
 
-php -t Documents/PHP -S localhost:8080
+### Prerequisities
 
-docker run -v $PWD:/src -e PYTHONPATH=$PYTHONPATH:/src -it fr python3 /src/SE_code/main.py --input-dir /src/uploads --id-classifier-path /src/output/50-id-classifier.pkl --gender-classifier-path /src/output/25-gender-classifier.pkl --age-classifier-path /src/output/5-age-classifier.pkl
+1. Python 3.5-3.8 installed
+2. Pip installed as well
 
+***
+
+### Starting the server
+
+1. `cd ./-Deprehendere`
+2. `pip install -r`
+3. `python main.py`
+
+***
+
+### Evaluating the Project
+
+1. Go to [http://localhost:5000](http://localhost:5000)
+2. Go to the evaluate tab on the top right
+3. Upload an image with a face
+4. See your results `Note: This can take anywhere from a fraction of a second to up to 10 seconds, depending on the size of the image and the processing power of your computer`
+
+***
+All done! Let me know of any Issues in the Issues tab.
